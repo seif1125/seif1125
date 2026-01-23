@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Seifeldeen Amr Kenawi</h1>
-<h3 align="center">A passionate frontSenior Frontend Engineer | React / Next.js / Vue.js | Fintech & SaaS Enthusiastend developer from India</h3>
+<h3 align="center">A passionate frontSenior Frontend Engineer | React / Next.js / Vue.js | Fintech & SaaS Enthusiastend developer from Egypt</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=seif1125&label=Profile%20views&color=0e75b6&style=flat" alt="seif1125" /> </p>
 
