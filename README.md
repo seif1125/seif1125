@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Seifeldeen Amr Kenawi</h1>
 <h3 align="center">A passionate frontSenior Frontend Engineer | React / Next.js / Vue.js | Fintech & SaaS Enthusiastend developer from Egypt</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=seif1125&label=Profile%20views&color=0e75b6&style=flat" alt="seif1125" /> </p>
+<p align="left"> <img src="[https://komarev.com/ghpvc/?username=seif1125&label=Profile%20views&color=0e75b6&style=flat](https://user-images.githubusercontent.com/6661165/91657958-61b4fd00-eb00-11ea-9def-dc7ef5367e34.png)" alt="seif1125" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=seif1125" alt="seif1125" /></a> </p>
 
