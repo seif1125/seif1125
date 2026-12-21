@@ -8,7 +8,7 @@ Senior frontend engineer in Cairo with 6+ years of React, Next.js and TypeScript
 
 ## What I'm working on
 
-- **[Clinicly](https://github.com/seif1125/clinicly)**: an Arabic-first website template for clinics in Egypt, built with Next.js
+- **Clinicly**: an Arabic-first website template for clinics in Egypt, built with Next.js
 - Writing short posts on LinkedIn about real frontend bugs and how to fix them
 
 ## Selected projects
